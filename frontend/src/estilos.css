@@ -1,0 +1,128 @@
+/* Estilos generales con tonos crema, para diferenciar este trabajo */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #faf3e0; /* crema claro de fondo */
+  color: #3a2e1f;
+}
+
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #6b4f2a;
+  border-bottom: 2px solid #d4b483;
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #6b4f2a;
+}
+
+/* Menú de navegación */
+.menu {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.menu button {
+  background-color: #d4b483;
+  color: #3a2e1f;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.menu button:hover {
+  background-color: #c19a6b;
+}
+
+/* Tabla */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fffaf0; /* crema más claro para las filas */
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.tabla th {
+  background-color: #d4b483;
+  color: #3a2e1f;
+  padding: 8px;
+  text-align: left;
+}
+
+.tabla td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #e8d9b8;
+}
+
+.tabla tr:hover {
+  background-color: #f5e9c9;
+}
+
+/* Formularios */
+.formulario {
+  background-color: #fffaf0;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #d4b483;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+}
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.formulario input,
+.formulario select {
+  padding: 6px;
+  border: 1px solid #c19a6b;
+  border-radius: 4px;
+  margin-top: 4px;
+  background-color: #ffffff;
+}
+
+.formulario button {
+  background-color: #6b4f2a;
+  color: #faf3e0;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.formulario button:hover {
+  background-color: #4d3819;
+}
+
+.error {
+  color: #b22222;
+  background-color: #fbe5e5;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.resultado {
+  background-color: #fffaf0;
+  border: 1px solid #d4b483;
+  padding: 16px;
+  border-radius: 6px;
+  margin-top: 16px;
+  max-width: 500px;
+}
